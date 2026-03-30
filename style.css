@@ -1,0 +1,70 @@
+nav li a {
+        color: white;
+        display: block;
+        text-decoration: none;
+        text-align: center;
+        border-right: 2px solid white; 
+        padding: 10px 8%;
+        width: 100%;  
+        box-sizing: border-box;
+        font-family: "Lucida Grande", "Lucida Sans Unicode", Tahoma, Geneva, Verdana, sans-serif;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: none;
+        font-size: 16px;
+    }
+nav li a:hover {
+    background-color: darkblue;
+}
+nav li {
+    flex: 1;
+    
+}
+nav li:last-child a {
+    border-right: none;
+}
+
+nav ul {
+    display: flex;
+    list-style-type: none;
+    background-color: blue;
+    padding: 0;
+    margin: 0;
+}
+footer {
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 3px;
+}
+h2 {
+    font-weight: normal;
+}
+h3 {
+    font-size: 24px;
+    clear: left;
+}
+ol,
+ul.ingredients {
+    font-size: 18px;
+}
+
+.spin-image {
+    display: block;
+    float: left;
+    margin: 0 20px 20px 0;
+    animation: spin 2s linear 1 forwards;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+ol li h2 {
+    font-size: 22px;
+}
